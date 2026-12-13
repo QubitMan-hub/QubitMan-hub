@@ -1,116 +1,50 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Qubit Man - Quantum Computing, Physics Engines and Featherweight Tools">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Qubit Man">
   <defs>
-    <radialGradient id="bgGlow" cx="50%" cy="46%" r="60%">
-      <stop offset="0%" stop-color="#1A2232"/>
-      <stop offset="55%" stop-color="#10141D"/>
-      <stop offset="100%" stop-color="#0A0D13"/>
-    </radialGradient>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#64748B" stop-opacity="0.15"/>
-      <stop offset="25%" stop-color="#CBD5E1" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#CBD5E1" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#64748B" stop-opacity="0.15"/>
+    <linearGradient id="lineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B949E" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#8B949E" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#E6EDF3" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#8B949E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B949E" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="circuitGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#475569" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#475569" stop-opacity="0.25"/>
+    <linearGradient id="traceFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6E7681" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#6E7681" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#8B949E" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#6E7681" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#6E7681" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#CBD5E1"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <style>
-      .pulse { animation: p 3.6s ease-in-out infinite; }
-      .pulse2 { animation: p 4.4s ease-in-out infinite 1.2s; }
-      .pulse3 { animation: p 3.2s ease-in-out infinite 2.1s; }
-      .flow { stroke-dasharray: 14 260; animation: f 4.5s linear infinite; }
-      .flowR { stroke-dasharray: 14 260; animation: f 4.5s linear infinite reverse; }
-      @keyframes p { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes f { from { stroke-dashoffset: 274; } to { stroke-dashoffset: 0; } }
-    </style>
   </defs>
 
-  <!-- Outer card -->
-  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bgGlow)" stroke="#263042" stroke-width="1.5"/>
+  <rect x="0.5" y="0.5" width="1199" height="179" rx="12" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
 
-  <!-- Subtle background quantum grid -->
-  <g stroke="#1E293B" stroke-width="0.7" opacity="0.4">
-    <line x1="0" y1="80" x2="1200" y2="80"/>
-    <line x1="0" y1="160" x2="1200" y2="160"/>
-    <line x1="0" y1="240" x2="1200" y2="240"/>
-    <line x1="200" y1="0" x2="200" y2="320"/>
-    <line x1="400" y1="0" x2="400" y2="320"/>
-    <line x1="600" y1="0" x2="600" y2="320"/>
-    <line x1="800" y1="0" x2="800" y2="320"/>
-    <line x1="1000" y1="0" x2="1000" y2="320"/>
+  <!-- Subtle monochrome wave from the Qubit Man mark -->
+  <path d="M 160 44 C 190 22, 220 22, 250 44 C 280 66, 310 66, 340 44 C 370 22, 400 22, 430 44 C 460 66, 490 66, 520 44 C 550 22, 580 22, 610 44 C 640 66, 670 66, 700 44 C 730 22, 760 22, 790 44 C 820 66, 850 66, 880 44 C 910 22, 940 22, 970 44 C 1000 66, 1020 60, 1040 44"
+        fill="none" stroke="url(#lineFade)" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Minimal quantum dots -->
+  <g fill="#E6EDF3" opacity="0.65">
+    <circle cx="295" cy="56" r="2.2"/>
+    <circle cx="475" cy="56" r="2.5"/>
+    <circle cx="565" cy="30" r="2.5"/>
+    <circle cx="655" cy="56" r="2.5"/>
+    <circle cx="745" cy="30" r="2.5"/>
+    <circle cx="835" cy="56" r="2.2"/>
   </g>
 
-  <!-- Top oscillating quantum wave (echoing the Qubit Man avatar) -->
-  <path d="M 190 66 C 215 38, 240 38, 265 66 C 290 94, 315 94, 340 66 C 365 38, 390 38, 415 66 C 440 94, 465 94, 490 66 C 515 38, 540 38, 565 66 C 590 94, 615 94, 640 66 C 665 38, 690 38, 715 66 C 740 94, 765 94, 790 66 C 815 38, 840 38, 865 66 C 890 94, 915 94, 940 66 C 965 38, 990 38, 1010 66"
-        fill="none" stroke="url(#waveGrad)" stroke-width="3.2" stroke-linecap="round" filter="url(#glow)"/>
-
-  <!-- Quantum particle dots along wave -->
-  <g filter="url(#glow)">
-    <circle class="pulse"  cx="245" cy="52" r="4.5" fill="#E2E8F0"/>
-    <circle class="pulse2" cx="305" cy="84" r="3.5" fill="#7DD3FC"/>
-    <circle class="pulse3" cx="378" cy="48" r="5"   fill="#F8FAFC"/>
-    <circle class="pulse"  cx="452" cy="84" r="4"   fill="#7DD3FC"/>
-    <circle class="pulse2" cx="528" cy="50" r="5.5" fill="#F8FAFC"/>
-    <circle class="pulse3" cx="602" cy="85" r="4.5" fill="#7DD3FC"/>
-    <circle class="pulse"  cx="676" cy="49" r="5"   fill="#F8FAFC"/>
-    <circle class="pulse2" cx="752" cy="84" r="4"   fill="#7DD3FC"/>
-    <circle class="pulse3" cx="828" cy="50" r="5"   fill="#F8FAFC"/>
-    <circle class="pulse"  cx="902" cy="83" r="3.5" fill="#7DD3FC"/>
-    <circle class="pulse2" cx="965" cy="54" r="4.5" fill="#E2E8F0"/>
-  </g>
-
-  <!-- Signature flanking quantum nodes -->
-  <g filter="url(#glow)">
-    <circle cx="315" cy="156" r="14" fill="#111827" stroke="#E2E8F0" stroke-width="4.5"/>
-    <circle class="pulse" cx="315" cy="156" r="5" fill="#7DD3FC"/>
-    <circle cx="885" cy="156" r="14" fill="#111827" stroke="#E2E8F0" stroke-width="4.5"/>
-    <circle class="pulse2" cx="885" cy="156" r="5" fill="#7DD3FC"/>
-  </g>
-
-  <!-- Main Title -->
-  <text x="600" y="168" text-anchor="middle" fill="url(#titleGrad)"
+  <!-- Flanking hollow nodes + clean wordmark -->
+  <circle cx="430" cy="98" r="6.5" fill="#0D1117" stroke="#C9D1D9" stroke-width="2"/>
+  <circle cx="770" cy="98" r="6.5" fill="#0D1117" stroke="#C9D1D9" stroke-width="2"/>
+  <text x="600" y="108" text-anchor="middle" fill="#F0F6FC"
         font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif"
-        font-size="56" font-weight="700" letter-spacing="10">QUBIT MAN</text>
+        font-size="34" font-weight="600" letter-spacing="8">QUBIT MAN</text>
 
-  <!-- Subtitle -->
-  <text x="600" y="205" text-anchor="middle" fill="#94A3B8"
-        font-family="'Segoe UI Variable Text','Segoe UI',system-ui,-apple-system,sans-serif"
-        font-size="14.5" font-weight="600" letter-spacing="3.5">QUANTUM COMPUTING  ·  PHYSICS ENGINES  ·  FEATHERWEIGHT TOOLS</text>
-
-  <!-- Symmetric PCB / circuit traces at bottom (echoing avatar) -->
-  <g fill="none" stroke="url(#circuitGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Left traces -->
-    <path d="M 120 264 L 220 264 L 258 294 L 415 294 L 448 272 L 585 272"/>
-    <path d="M 210 264 L 245 244 L 395 244 L 425 262 L 560 262"/>
-    <path d="M 290 278 L 380 278 L 408 256 L 520 256"/>
-    <path d="M 335 232 L 430 232 L 455 248 L 570 248"/>
-    <!-- Right traces (mirror) -->
-    <path d="M 1080 264 L 980 264 L 942 294 L 785 294 L 752 272 L 615 272"/>
-    <path d="M 990 264 L 955 244 L 805 244 L 775 262 L 640 262"/>
-    <path d="M 910 278 L 820 278 L 792 256 L 680 256"/>
-    <path d="M 865 232 L 770 232 L 745 248 L 630 248"/>
+  <!-- Quiet symmetric circuit hairline -->
+  <g fill="none" stroke="url(#traceFade)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 180 144 L 360 144 L 384 158 L 540 158 L 560 144 L 592 144"/>
+    <path d="M 310 144 L 332 132 L 500 132 L 518 144"/>
+    <path d="M 1020 144 L 840 144 L 816 158 L 660 158 L 640 144 L 608 144"/>
+    <path d="M 890 144 L 868 132 L 700 132 L 682 144"/>
   </g>
-
-  <!-- Animated glowing energy pulses along main circuit traces -->
-  <g fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
-    <path class="flow"  d="M 120 264 L 220 264 L 258 294 L 415 294 L 448 272 L 585 272"/>
-    <path class="flowR" d="M 1080 264 L 980 264 L 942 294 L 785 294 L 752 272 L 615 272"/>
-  </g>
-
-  <!-- Center circuit diamond junction -->
-  <polygon points="600,256 610,266 600,276 590,266" fill="#0B0E14" stroke="#7DD3FC" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="600" cy="144" r="3" fill="#8B949E"/>
 </svg>
